@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-11-29T23:55:43.595Z",
+  "updated_at": "2026-11-30T07:53:10.489Z",
   "profile_public": true,
   "total_games": 151,
   "total_hours": 4651.9,
   "currently_playing": null,
-  "persona_state": 4,
+  "persona_state": 0,
   "top_games": [
     {
       "appid": 1049590,
@@ -56,13 +56,6 @@
     }
   ],
   "recent_games": [
-    {
-      "appid": 1142710,
-      "name": "Total War: WARHAMMER III",
-      "hours_2weeks": 1.8,
-      "hours_total": 47.5,
-      "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/1142710/6db17b5e504c0850a9a60edac9152de019d0d3a8.jpg"
-    },
     {
       "appid": 553850,
       "name": "HELLDIVERS™ 2",
