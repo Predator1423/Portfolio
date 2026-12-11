@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-11T05:42:52.154Z",
+  "updated_at": "2026-12-11T23:13:07.071Z",
   "profile_public": true,
   "total_games": 151,
-  "total_hours": 4651.9,
+  "total_hours": 4652,
   "currently_playing": null,
-  "persona_state": 3,
+  "persona_state": 0,
   "top_games": [
     {
       "appid": 1049590,
@@ -56,6 +56,13 @@
     }
   ],
   "recent_games": [
+    {
+      "appid": 1142710,
+      "name": "Total War: WARHAMMER III",
+      "hours_2weeks": 0.2,
+      "hours_total": 47.6,
+      "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/1142710/6db17b5e504c0850a9a60edac9152de019d0d3a8.jpg"
+    },
     {
       "appid": 993090,
       "name": "Lossless Scaling",
