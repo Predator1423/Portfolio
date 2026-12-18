@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-18T09:22:37.466Z",
+  "updated_at": "2026-12-18T17:37:04.589Z",
   "profile_public": true,
   "total_games": 151,
-  "total_hours": 4654.7,
+  "total_hours": 4657.3,
   "currently_playing": null,
-  "persona_state": 0,
+  "persona_state": 1,
   "top_games": [
     {
       "appid": 1049590,
@@ -59,8 +59,8 @@
     {
       "appid": 2868840,
       "name": "Slay the Spire 2",
-      "hours_2weeks": 1.8,
-      "hours_total": 135.9,
+      "hours_2weeks": 4.3,
+      "hours_total": 138.4,
       "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/2868840/f92b09dab91f1d1738f72fe0dd9be18dcc2901f9.jpg"
     },
     {
