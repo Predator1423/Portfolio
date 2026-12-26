@@ -1,13 +1,10 @@
 {
-  "updated_at": "2026-12-25T18:37:37.939Z",
+  "updated_at": "2026-12-26T01:01:04.766Z",
   "profile_public": true,
   "total_games": 151,
-  "total_hours": 4692.3,
-  "currently_playing": {
-    "name": "Total War: WARHAMMER III",
-    "appid": "1142710"
-  },
-  "persona_state": 1,
+  "total_hours": 4696.1,
+  "currently_playing": null,
+  "persona_state": 0,
   "top_games": [
     {
       "appid": 1049590,
@@ -62,8 +59,8 @@
     {
       "appid": 1142710,
       "name": "Total War: WARHAMMER III",
-      "hours_2weeks": 35.9,
-      "hours_total": 83.5,
+      "hours_2weeks": 39.7,
+      "hours_total": 87.4,
       "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/1142710/6db17b5e504c0850a9a60edac9152de019d0d3a8.jpg"
     },
     {
