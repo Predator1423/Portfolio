@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-30T14:00:09.728Z",
+  "updated_at": "2026-12-30T23:33:24.993Z",
   "profile_public": true,
   "total_games": 151,
-  "total_hours": 4711.1,
+  "total_hours": 4712.6,
   "currently_playing": null,
-  "persona_state": 1,
+  "persona_state": 0,
   "top_games": [
     {
       "appid": 1049590,
@@ -59,15 +59,15 @@
     {
       "appid": 1142710,
       "name": "Total War: WARHAMMER III",
-      "hours_2weeks": 50.1,
-      "hours_total": 98.7,
+      "hours_2weeks": 50.4,
+      "hours_total": 98.9,
       "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/1142710/6db17b5e504c0850a9a60edac9152de019d0d3a8.jpg"
     },
     {
       "appid": 2868840,
       "name": "Slay the Spire 2",
-      "hours_2weeks": 8,
-      "hours_total": 142.1,
+      "hours_2weeks": 7.5,
+      "hours_total": 143.4,
       "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/2868840/f92b09dab91f1d1738f72fe0dd9be18dcc2901f9.jpg"
     }
   ]
